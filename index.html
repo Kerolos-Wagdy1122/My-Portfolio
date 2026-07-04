@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kero Wagdy — Front-End Developer</title>
+  <meta name="description"
+    content="Portfolio of Kero Wagdy, a passionate front-end developer specializing in building modern, user-centric web interfaces with HTML, CSS, JavaScript, and React." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#" class="navbar__logo">
+        <img src="Kero Wagdy Logo.png" alt="Kero Wagdy Logo" />
+      </a>
+      <button class="navbar__toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="navbar__menu" id="nav-menu">
+        <ul class="navbar__list">
+          <li><a href="#hero" class="navbar__link active">Home</a></li>
+          <li><a href="#about" class="navbar__link">About</a></li>
+          <li><a href="#skills" class="navbar__link">Skills</a></li>
+          <li><a href="#projects" class="navbar__link">Projects</a></li>
+          <li><a href="#contact" class="navbar__link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════ HERO ═══════════════════════ -->
+    <section class="hero" id="hero">
+      <div class="hero__bg-glow"></div>
+      <div class="container hero__inner">
+        <div class="hero__content fade-in">
+          <p class="hero__greeting">Hello, I'm</p>
+          <h1 class="hero__name">Kero Wagdy</h1>
+          <p class="hero__tagline">
+            I craft <span class="accent">pixel-perfect</span>, responsive &amp; interactive web experiences with modern
+            front-end technologies.
+          </p>
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">
+              <i class="fas fa-briefcase"></i> View My Work
+            </a>
+            <a href="Kerolos Wagdy Resume.pdf" class="btn btn--outline" download>
+              <i class="fas fa-download"></i> Download Resume
+            </a>
+          </div>
+        </div>
+        <div class="hero__image fade-in">
+          <div class="hero__image-wrapper">
+            <img src="Kerolos Wagdy Profile Picture.png" alt="Kero Wagdy profile picture" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ ABOUT ═══════════════════════ -->
+    <section class="section about" id="about">
+      <div class="container">
+        <h2 class="section__title fade-in">About <span class="accent">Me</span></h2>
+        <div class="about__grid fade-in">
+          <div class="about__text">
+            <p>
+              I'm a <strong>Computer Science student</strong> and aspiring front-end developer who is deeply passionate
+              about turning complex problems into elegant, intuitive digital experiences. My journey in web development
+              began with a curiosity for how interfaces feel, and has since evolved into a dedication to building
+              <strong>user-centric, accessible</strong>, and performant web applications.
+            </p>
+            <p>
+              I thrive on problem-solving—whether it's debugging a tricky layout or architecting a component system from
+              scratch. I'm constantly learning, experimenting with the latest technologies, and pushing myself to write
+              cleaner, more efficient code every day.
+            </p>
+          </div>
+          <div class="about__stats">
+            <div class="stat-card">
+              <span class="stat-card__number accent">4+</span>
+              <span class="stat-card__label">Projects Completed</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__number accent">10+</span>
+              <span class="stat-card__label">Technologies Mastered</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__number accent">∞</span>
+              <span class="stat-card__label">Passion for Learning</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ SKILLS ═══════════════════════ -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <h2 class="section__title fade-in">My <span class="accent">Skills</span></h2>
+        <div class="skills__grid fade-in">
+
+          <div class="skill-card">
+            <i class="fab fa-html5 skill-card__icon" style="color:#e34f26"></i>
+            <h3 class="skill-card__name">HTML5</h3>
+            <p class="skill-card__desc">Semantic, accessible markup</p>
+          </div>
+
+          <div class="skill-card">
+            <i class="fab fa-css3-alt skill-card__icon" style="color:#1572b6"></i>
+            <h3 class="skill-card__name">CSS3</h3>
+            <p class="skill-card__desc">Flexbox, Grid &amp; animations</p>
+          </div>
+
+          <div class="skill-card">
+            <i class="fab fa-js skill-card__icon" style="color:#f7df1e"></i>
+            <h3 class="skill-card__name">JavaScript</h3>
+            <p class="skill-card__desc">ES6+, DOM, async patterns</p>
+          </div>
+
+          <div class="skill-card">
+            <i class="fas fa-code skill-card__icon" style="color:#3178c6"></i>
+            <h3 class="skill-card__name">TypeScript</h3>
+            <p class="skill-card__desc">Type-safe JavaScript development</p>
+          </div>
+
+          <div class="skill-card">
+            <i class="fab fa-react skill-card__icon" style="color:#61dafb"></i>
+            <h3 class="skill-card__name">React</h3>
+            <p class="skill-card__desc">Components, hooks &amp; state</p>
+          </div>
+
+          <div class="skill-card">
+            <i class="fab fa-git-alt skill-card__icon" style="color:#f05032"></i>
+            <h3 class="skill-card__name">Git &amp; GitHub</h3>
+            <p class="skill-card__desc">Version control &amp; collaboration</p>
+          </div>
+
+          <div class="skill-card">
+            <i class="fab fa-bootstrap skill-card__icon" style="color:#7952b3"></i>
+            <h3 class="skill-card__name">Bootstrap</h3>
+            <p class="skill-card__desc">Rapid UI prototyping</p>
+          </div>
+
+          <div class="skill-card">
+            <svg class="skill-card__icon" style="color:#38bdf8" viewBox="0 0 24 24" fill="currentColor" width="1em"
+              height="1em">
+              <path
+                d="M12.001 4.8c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624C13.666 10.618 15.027 12 18.001 12c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C16.337 6.182 14.976 4.8 12.001 4.8zm-6 7.2c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624 1.177 1.194 2.538 2.576 5.512 2.576 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C10.337 13.382 8.976 12 6.001 12z" />
+            </svg>
+            <h3 class="skill-card__name">Tailwind CSS</h3>
+            <p class="skill-card__desc">Utility-first CSS framework</p>
+          </div>
+
+          <div class="skill-card">
+            <i class="fab fa-figma skill-card__icon" style="color:#a259ff"></i>
+            <h3 class="skill-card__name">Figma</h3>
+            <p class="skill-card__desc">Design to code workflow</p>
+          </div>
+
+          <div class="skill-card">
+            <i class="fab fa-docker skill-card__icon" style="color:#2496ed"></i>
+            <h3 class="skill-card__name">Docker</h3>
+            <p class="skill-card__desc">Containerization &amp; deployment</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <h2 class="section__title fade-in">Featured <span class="accent">Projects</span></h2>
+        <div class="projects__grid">
+
+          <!-- Project 1 -->
+          <article class="project-card fade-in">
+            <div class="project-card__image">
+              <img src="https://placehold.co/600x360/1a1a2e/0ea5e9?text=E-Commerce+Store&font=inter"
+                alt="E-Commerce Store project thumbnail" />
+              <div class="project-card__overlay">
+                <a href="#" class="btn btn--sm btn--primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                <a href="#" class="btn btn--sm btn--outline"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">E-Commerce Store</h3>
+              <p class="project-card__desc">
+                A fully responsive online store with product filtering, cart functionality, and a seamless checkout
+                experience.
+              </p>
+              <div class="project-card__tags">
+                <span>React</span><span>CSS Modules</span><span>Firebase</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card fade-in">
+            <div class="project-card__image">
+              <img src="https://placehold.co/600x360/1a1a2e/0ea5e9?text=Task+Manager+App&font=inter"
+                alt="Task Manager App project thumbnail" />
+              <div class="project-card__overlay">
+                <a href="#" class="btn btn--sm btn--primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                <a href="#" class="btn btn--sm btn--outline"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Task Manager App</h3>
+              <p class="project-card__desc">
+                A drag-and-drop task organizer with categories, due dates, and local storage persistence for offline
+                use.
+              </p>
+              <div class="project-card__tags">
+                <span>JavaScript</span><span>HTML5</span><span>CSS3</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card fade-in">
+            <div class="project-card__image">
+              <img src="https://placehold.co/600x360/1a1a2e/0ea5e9?text=Weather+Dashboard&font=inter"
+                alt="Weather Dashboard project thumbnail" />
+              <div class="project-card__overlay">
+                <a href="#" class="btn btn--sm btn--primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                <a href="#" class="btn btn--sm btn--outline"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Weather Dashboard</h3>
+              <p class="project-card__desc">
+                A real-time weather app fetching data from an external API with dynamic backgrounds and 5-day forecasts.
+              </p>
+              <div class="project-card__tags">
+                <span>JavaScript</span><span>REST API</span><span>CSS3</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card fade-in">
+            <div class="project-card__image">
+              <img src="https://placehold.co/600x360/1a1a2e/0ea5e9?text=Portfolio+Website&font=inter"
+                alt="Portfolio Website project thumbnail" />
+              <div class="project-card__overlay">
+                <a href="#" class="btn btn--sm btn--primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                <a href="#" class="btn btn--sm btn--outline"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Portfolio Website</h3>
+              <p class="project-card__desc">
+                A sleek personal portfolio featuring smooth scroll animations, dark mode, and a fully responsive design.
+              </p>
+              <div class="project-card__tags">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ CONTACT ═══════════════════════ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <h2 class="section__title fade-in">Get In <span class="accent">Touch</span></h2>
+        <div class="contact__grid fade-in">
+
+          <form class="contact__form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project…"
+                required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+
+          <div class="contact__info">
+            <h3>Let's connect</h3>
+            <p>Have a project in mind or just want to say hi? Feel free to reach out through the form or find me on
+              social media.</p>
+            <div class="contact__socials">
+              <a href="https://www.linkedin.com/in/kerolos-wagdy/" target="_blank" rel="noopener noreferrer"
+                aria-label="LinkedIn" class="social-link">
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a href="https://github.com/Kerolos-Wagdy1122" target="_blank" rel="noopener noreferrer"
+                aria-label="GitHub" class="social-link">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://www.upwork.com/freelancers/~016ad471c00521eca0?mp_source=share" target="_blank"
+                rel="noopener noreferrer" aria-label="Upwork" class="social-link">
+                <i class="fas fa-briefcase"></i>
+              </a>
+            </div>
+            <div class="contact__email">
+              <i class="fas fa-envelope accent"></i>
+              <a href="mailto:keroloswagdy931@gmail.com">keroloswagdy931@gmail.com</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; 2026 Kero Wagdy. Built with <i class="fas fa-heart accent"></i> and clean code.</p>
+      <a href="#hero" class="footer__top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
